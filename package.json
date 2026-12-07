@@ -8,7 +8,7 @@
   },
   "license": "MIT",
   "peerDependencies": {
-    "rollup": "^4.69.2"
+    "rollup": "^4.70.0"
   },
   "peerDependenciesMeta": {
     "rollup": {
@@ -30,11 +30,11 @@
   },
   "dependencies": {
     "brotli-unicode": "latest",
-    "rollup": "^4.69.2"
+    "rollup": "^4.70.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@rollup/plugin-commonjs": "^29.0.3",
+    "@rollup/plugin-commonjs": "^29.1.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-typescript": "^12.3.1",
     "@types/node": "^26.6.11",
@@ -42,8 +42,8 @@
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "jsdoc": "^4.0.5",
-    "knip": "^6.49.0",
-    "prettier": "^3.10.1",
+    "knip": "^6.51.1",
+    "prettier": "^3.10.2",
     "rimraf": "^6.1.4",
     "rollup-plugin-dts": "^6.5.1",
     "tslib": "^2.9.1",
