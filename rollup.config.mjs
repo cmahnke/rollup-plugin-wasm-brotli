@@ -1,7 +1,6 @@
 import nodeResolve from "@rollup/plugin-node-resolve";
 import typescript from "@rollup/plugin-typescript";
 import commonjs from "@rollup/plugin-commonjs";
-import { dts } from "rollup-plugin-dts";
 
 const configs = [
   {
@@ -20,14 +19,6 @@ const configs = [
         }
       })
     ]
-  },
-  {
-    input: "src/rollup-plugin-wasm-brotli.ts",
-    output: {
-      file: "dist/index.d.ts",
-      format: "es"
-    },
-    plugins: [dts()]
   },
   {
     input: "src/compress.ts",
